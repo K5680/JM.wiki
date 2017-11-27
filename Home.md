@@ -3,6 +3,6 @@
 
 
 
-![Title](https://github.com/K5680/JM/raw/master/JamppaMaalla/Documents/reuna.png)
+![Title](https://github.com/K5680/JM/raw/master/Documents/reuna.png)
 
 
