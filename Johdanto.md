@@ -4,4 +4,5 @@ Mobiiliprojektia varten aloin tutkimaan erilaisia jatkokehitysvaihtoehtoja. Lopu
 
 
 
+Täällä edellisen projektin github:
 [JamppaMaalla -github](https://github.com/K5680/JamppaMaalla)
