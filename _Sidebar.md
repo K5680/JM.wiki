@@ -1,1 +1,2 @@
 ![](Documents/reuna.png)
+valikko
