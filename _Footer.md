@@ -1,1 +1,1 @@
- © Vesa Vertainen
+2017 / K5680 / VV
